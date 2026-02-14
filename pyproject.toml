@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Reusable PDF/image intake for OpenAI Responses API workflows."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 authors = [
   { name = "Jeff Harris" }
 ]
