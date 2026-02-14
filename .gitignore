@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 *.egg-info/
 .venv/
+.env
+.env.*
+*.pem
+*.key
